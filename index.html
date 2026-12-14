@@ -1,19 +1,253 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Inicio · Dibby (beta)</title><meta name="robots" content="noindex"><link rel="icon" href="favicon.ico">
-<style>body{margin:0;background:#0C1733;color:#EAF0FF;font:17px/1.6 -apple-system,system-ui,'Segoe UI',Roboto,sans-serif}
-main{max-width:720px;margin:0 auto;padding:32px 20px 64px}h1{font-size:30px;line-height:1.2;margin:8px 0 4px}
-h2{font-size:20px;margin:28px 0 6px;color:#FFD84D}a{color:#7FC8FF}.tag{display:inline-block;background:#FF5A5F;color:#fff;
-font-weight:800;font-size:13px;padding:2px 8px;border-radius:6px}.muted{color:#9FB0D6;font-size:15px}nav a{margin-right:14px}
-hr{border:0;border-top:1px solid #24345F;margin:32px 0}</style></head><body><main><nav><a href="./">Dibby beta</a><a href="privacidad">Privacidad</a><a href="terminos">Términos</a><a href="reglas">Reglas</a><a href="soporte">Soporte</a></nav>
-<p><span class="tag">VERSIÓN DE PRUEBA</span></p>
-<h1>Dibby: versión de prueba</h1>
-<p>Dibby es un feed infinito de minijuegos de unos segundos. Esta es una versión de prueba que se reparte por TestFlight
-para encontrar errores y ajustar la dificultad antes del lanzamiento.</p>
-<p>¿Encontraste un error o tienes una idea? Mándala desde TestFlight (captura de pantalla → Compartir comentarios) o
-escríbenos a <a href="mailto:alexscalderon4@gmail.com">alexscalderon4@gmail.com</a>.</p>
-<p lang="en" class="muted">Dibby is an endless feed of tiny minigames. This is a TestFlight beta. Send feedback from
-TestFlight or write to alexscalderon4@gmail.com.</p>
-<hr><p class="muted">Vigente desde el 7 de diciembre de 2026. Estas páginas cubren solo la versión de prueba de Dibby
-distribuida por TestFlight. Antes del lanzamiento público se publicarán el aviso de privacidad y los términos completos.</p>
-</main></body></html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dibby: más de 80 minijuegos en un feed infinito</title>
+<meta name="description" content="Dibby es un feed infinito de más de 80 minijuegos de 30 segundos. Pasa la meta y sigue el siguiente. Reto diario, rachas, cofres y ligas. Gratis, para iPhone.">
+<link rel="canonical" href="https://playdibby.com/">
+<meta name="theme-color" content="#0C1733">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<!-- Smart App Banner de Safari: descomentar cuando la app esté publicada y poner su ID de App Store
+     (App Store Connect → App Information → Apple ID, solo números).
+<meta name="apple-itunes-app" content="app-id=TODO">
+-->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dibby">
+<meta property="og:locale" content="es_MX">
+<meta property="og:url" content="https://playdibby.com/">
+<meta property="og:title" content="Dibby: ¿ya hiciste tu Dibby de hoy?">
+<meta property="og:description" content="Más de 80 minijuegos de 30 segundos, uno tras otro. Pasa la meta y el feed sigue solo. Muy pronto en App Store.">
+<meta property="og:image" content="https://playdibby.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dibby, la mascota amarilla en forma de D, junto al logotipo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dibby: ¿ya hiciste tu Dibby de hoy?">
+<meta name="twitter:description" content="Más de 80 minijuegos de 30 segundos, uno tras otro. Muy pronto en App Store.">
+<meta name="twitter:image" content="https://playdibby.com/assets/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Dibby, inicio">
+      <img class="mark" src="/assets/dibby_mark.svg" alt="" width="44" height="44">
+      <img class="word" src="/assets/dibby_wordmark.svg" alt="Dibby" width="92" height="42">
+    </a>
+    <nav aria-label="Principal">
+      <a href="/reglas">Reglas</a>
+      <a href="/soporte">Soporte</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <img class="hero-word" src="/assets/dibby_wordmark.svg" alt="Dibby" width="360" height="166">
+        <h1 class="outlined">¿Ya hiciste tu Dibby de hoy?</h1>
+        <p class="pitch"><strong>Más de 80 minijuegos de 30 segundos</strong>, uno detrás de otro. Toca, desliza o mantén. Llega a la meta y el feed pasa solo al siguiente. Cada vuelta va más rápido y al final te espera un jefe.</p>
+        <div class="cta">
+          <span class="btn" role="link" aria-disabled="true">Muy pronto en App Store</span>
+          <p class="note">Próximamente en Android.</p>
+        </div>
+      </div>
+
+      <div class="stage">
+        <svg class="phone" viewBox="0 0 300 600" role="img" aria-label="Pantalla de Dibby: tres corazones, vuelta 2, la barra de meta casi llena y el siguiente juego asomando abajo">
+          <defs>
+            <clipPath id="scr"><rect x="22" y="22" width="256" height="556" rx="32"/></clipPath>
+          </defs>
+          <rect x="5" y="5" width="290" height="590" rx="46" fill="#28407F" stroke="#0A1330" stroke-width="6"/>
+          <rect x="22" y="22" width="256" height="556" rx="32" fill="#13224A"/>
+          <g clip-path="url(#scr)">
+            <!-- patrón diagonal muy suave -->
+            <g stroke="#1A2D5E" stroke-width="14">
+              <path d="M-40 120 L200 -120 M-40 220 L300 -120 M-40 320 L360 -80 M-40 420 L360 20 M-40 520 L360 120 M-40 620 L360 220 M20 660 L360 320 M120 660 L360 420"/>
+            </g>
+            <!-- corazones -->
+            <g stroke="#0A1330" stroke-width="3" stroke-linejoin="round">
+              <path d="M48 70 c-12 -9 -16 -14 -16 -21 c0 -6 5 -10 10 -10 c3 0 5 2 6 4 c1 -2 3 -4 6 -4 c5 0 10 4 10 10 c0 7 -4 12 -16 21 z" fill="#FF4D5E"/>
+              <path d="M80 70 c-12 -9 -16 -14 -16 -21 c0 -6 5 -10 10 -10 c3 0 5 2 6 4 c1 -2 3 -4 6 -4 c5 0 10 4 10 10 c0 7 -4 12 -16 21 z" fill="#FF4D5E"/>
+              <path d="M112 70 c-12 -9 -16 -14 -16 -21 c0 -6 5 -10 10 -10 c3 0 5 2 6 4 c1 -2 3 -4 6 -4 c5 0 10 4 10 10 c0 7 -4 12 -16 21 z" fill="#28407F"/>
+            </g>
+            <rect x="176" y="38" width="86" height="32" rx="10" fill="#1F3270" stroke="#0A1330" stroke-width="3"/>
+            <text x="219" y="61" text-anchor="middle" font-family="Lilita One, sans-serif" font-size="18" fill="#FFFFFF">Vuelta 2</text>
+            <!-- marcador -->
+            <text x="150" y="134" text-anchor="middle" font-family="Lilita One, sans-serif" font-size="46" fill="#FFFFFF" stroke="#0A1330" stroke-width="7" paint-order="stroke" stroke-linejoin="round">1 240</text>
+            <!-- barra de meta -->
+            <rect x="40" y="152" width="220" height="24" rx="12" fill="#0C1733" stroke="#0A1330" stroke-width="3"/>
+            <rect x="43" y="155" width="168" height="18" rx="9" fill="#FFC93C"/>
+            <rect x="43" y="166" width="168" height="7" rx="3.5" fill="#C98A00"/>
+            <path d="M246 146 V184" stroke="#0A1330" stroke-width="4" stroke-linecap="round"/>
+            <path d="M248 146 h16 l-5 7 l5 7 h-16 z" fill="#3DDC84" stroke="#0A1330" stroke-width="3" stroke-linejoin="round"/>
+            <!-- juego: tocar los círculos -->
+            <g stroke="#0A1330" stroke-width="4">
+              <circle cx="78" cy="256" r="22" fill="#FF6FA8"/>
+              <circle cx="228" cy="402" r="28" fill="#3DDC84"/>
+              <circle cx="150" cy="326" r="48" fill="#3EC7F0"/>
+              <circle cx="150" cy="326" r="26" fill="#FFFFFF"/>
+              <circle cx="150" cy="326" r="11" fill="#3EC7F0"/>
+            </g>
+            <circle cx="150" cy="326" r="66" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+            <!-- ráfaga de formas sólidas -->
+            <g stroke="#0A1330" stroke-width="3" stroke-linejoin="round">
+              <rect x="210" y="262" width="18" height="18" rx="3" transform="rotate(20 219 271)" fill="#FFC93C"/>
+              <path d="M70 360 l12 -20 l12 20 z" fill="#FFC93C"/>
+              <path d="M226 330 l5 -11 l5 11 l11 5 l-11 5 l-5 11 l-5 -11 l-11 -5 z" fill="#FFFFFF"/>
+              <rect x="88" y="410" width="14" height="14" rx="3" transform="rotate(-15 95 417)" fill="#FF6FA8"/>
+              <path d="M160 232 l4 -9 l4 9 l9 4 l-9 4 l-4 9 l-4 -9 l-9 -4 z" fill="#3DDC84"/>
+            </g>
+            <text x="150" y="476" text-anchor="middle" font-family="Lilita One, sans-serif" font-size="30" fill="#FFFFFF" stroke="#0A1330" stroke-width="6" paint-order="stroke" stroke-linejoin="round">+120</text>
+            <!-- siguiente juego asomando -->
+            <rect x="22" y="506" width="256" height="100" rx="26" fill="#3DDC84" stroke="#0A1330" stroke-width="4"/>
+            <rect x="22" y="530" width="256" height="80" fill="#1F9A55"/>
+            <rect x="22" y="506" width="256" height="30" rx="26" fill="#3DDC84"/>
+            <path d="M136 528 l14 -12 l14 12" fill="none" stroke="#0A1330" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M136 528 l14 -12 l14 12" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="150" y="562" text-anchor="middle" font-family="Lilita One, sans-serif" font-size="20" fill="#FFFFFF" stroke="#0A1330" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Siguiente</text>
+          </g>
+          <rect x="22" y="22" width="256" height="556" rx="32" fill="none" stroke="#0A1330" stroke-width="4"/>
+        </svg>
+        <img class="buddy" src="/assets/dibby_mark.svg" alt="" width="150" height="150">
+      </div>
+    </div>
+  </section>
+
+  <section class="band dark" aria-labelledby="como">
+    <div class="wrap">
+      <h2 id="como" class="outlined">Así se juega</h2>
+      <p class="lead">Abres la app y ya estás jugando. Sin menús de por medio.</p>
+      <div class="steps">
+        <div class="panel step">
+          <h3>Pasa la meta</h3>
+          <p>Cada juego tiene una barra de meta y 30 segundos. Llénala y el feed se desliza solo al siguiente. El tiempo que te sobre suma puntos.</p>
+        </div>
+        <div class="panel step">
+          <h3>Cuida tus corazones</h3>
+          <p>Empiezas con tres. Si no llegas a la meta pierdes uno y el feed sigue. Sin corazones, puedes revivir o cerrar la corrida.</p>
+        </div>
+        <div class="panel step">
+          <h3>Vence al jefe</h3>
+          <p>Cada vuelta son seis juegos y el último es un jefe con un giro: espejo, niebla o turbo. Ganarle te devuelve un corazón y te da un cofre.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="que">
+    <div class="wrap">
+      <h2 id="que" class="outlined">Lo que hay dentro</h2>
+      <p class="lead">Partidas cortas para cuando tienes un minuto, y motivos para volver mañana.</p>
+      <div class="features">
+        <article class="panel feature">
+          <div class="tile gold" aria-hidden="true">
+            <svg viewBox="0 0 40 40"><g stroke="#0A1330" stroke-width="3" stroke-linejoin="round"><rect x="10" y="3" width="20" height="8" rx="3" fill="#FFFFFF"/><rect x="6" y="14" width="28" height="23" rx="5" fill="#FFFFFF"/></g><path d="M14 29 l6 -6 l6 6" fill="none" stroke="#0A1330" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <h3>Un feed infinito de más de 80 minijuegos</h3>
+            <p>Juegos originales de tocar, deslizar y mantener. Nunca sabes cuál viene, nunca se repite uno de los últimos doce y cada vuelta corren un poco más rápido.</p>
+          </div>
+        </article>
+        <article class="panel feature">
+          <div class="tile cyan" aria-hidden="true">
+            <svg viewBox="0 0 40 40"><g stroke="#0A1330" stroke-width="3" stroke-linejoin="round"><rect x="5" y="8" width="30" height="27" rx="5" fill="#FFFFFF"/><path d="M5 15 h30" /></g><rect x="11" y="20" width="6" height="6" rx="1.5" fill="#3DDC84" stroke="#0A1330" stroke-width="2"/><rect x="23" y="20" width="6" height="6" rx="1.5" fill="#FFC93C" stroke="#0A1330" stroke-width="2"/><path d="M13 4 v7 M27 4 v7" stroke="#0A1330" stroke-width="3.5" stroke-linecap="round"/></svg>
+          </div>
+          <div>
+            <h3>Reto diario para compartir</h3>
+            <p>Los mismos doce juegos para todos, un solo intento. Compara tu resultado sin spoilers con tus amigos.</p>
+            <div class="share" aria-label="Ejemplo de resultado compartido: Dibby número 142, vuelta 2, 9 840 puntos">
+              <div class="t1">Dibby #142</div>
+              <div class="row" aria-hidden="true"><span class="sq g"></span><span class="sq g"></span><span class="sq y"></span><span class="sq g"></span><span class="sq r"></span><span class="sq g"></span></div>
+              <div class="t2">Vuelta 2, 9 840 puntos</div>
+            </div>
+          </div>
+        </article>
+        <article class="panel feature">
+          <div class="tile green" aria-hidden="true">
+            <svg viewBox="0 0 40 40"><g stroke="#0A1330" stroke-width="3" stroke-linejoin="round"><path d="M5 17 a6 6 0 0 1 6 -6 h18 a6 6 0 0 1 6 6 v3 H5 z" fill="#FFC93C"/><rect x="5" y="20" width="30" height="14" rx="3" fill="#FFC93C"/><rect x="16" y="16" width="8" height="10" rx="2" fill="#FFFFFF"/></g></svg>
+          </div>
+          <div>
+            <h3>Racha y cofres</h3>
+            <p>Juega un día y otro y tu racha crece, con premios en los 3, 7, 14, 30 y 100 días. Los cofres se ganan jugando, se abren con el tiempo y siempre muestran sus probabilidades.</p>
+          </div>
+        </article>
+        <article class="panel feature">
+          <div class="tile purple" aria-hidden="true">
+            <svg viewBox="0 0 40 40"><g stroke="#0A1330" stroke-width="3" stroke-linejoin="round"><path d="M11 6 h18 v8 a9 9 0 0 1 -18 0 z" fill="#FFC93C"/><path d="M11 9 h-5 v3 a5 5 0 0 0 5 5 M29 9 h5 v3 a5 5 0 0 1 -5 5" fill="none"/><rect x="17" y="23" width="6" height="6" fill="#FFC93C"/><rect x="11" y="29" width="18" height="6" rx="2" fill="#FFFFFF"/></g></svg>
+          </div>
+          <div>
+            <h3>Ligas y temporadas</h3>
+            <p>Cada semana compites en una liga de 30 jugadores de tu nivel: sube de Bronce a Leyenda. Cada temporada trae su pase, con premios gratis y skins que se ven en todos los juegos.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band dark" aria-labelledby="faq">
+    <div class="wrap">
+      <h2 id="faq" class="outlined">Preguntas</h2>
+      <div class="faq">
+        <details>
+          <summary>¿Es gratis?</summary>
+          <div>
+            <p>Sí. Puedes jugar todo sin pagar. Hay compras opcionales (diamantes, el pase de temporada y la suscripción VIP) y anuncios con recompensa que solo ves si tú decides verlos.</p>
+            <p>Los precios se muestran siempre en pesos antes de comprar.</p>
+          </div>
+        </details>
+        <details>
+          <summary>¿Desde qué edad se puede jugar?</summary>
+          <div>
+            <p>Desde los 13 años. De 13 a 17 la app activa el modo adolescente: un tope de gasto de MXN 500 al mes y sin ofertas emergentes.</p>
+          </div>
+        </details>
+        <details>
+          <summary>¿Puedo apostar dinero?</summary>
+          <div>
+            <p>No. Dibby no tiene apuestas ni premios en dinero real. Las fichas y los diamantes no se pueden cambiar por dinero ni transferir, y los cofres nunca se venden.</p>
+          </div>
+        </details>
+        <details>
+          <summary>¿Cómo borro mi cuenta?</summary>
+          <div>
+            <p>En la app: Perfil, luego Eliminar cuenta. Se borran tu cuenta y los datos asociados. Si ya no tienes la app, escríbenos desde el correo de tu cuenta; los detalles están en <a href="/soporte#borrar">Soporte</a>.</p>
+          </div>
+        </details>
+        <details>
+          <summary>¿Cuándo sale?</summary>
+          <div>
+            <p>Muy pronto en iPhone, primero en México y Latinoamérica. La versión de Android llega después.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Dibby, inicio">
+      <img class="mark" src="/assets/dibby_mark.svg" alt="" width="36" height="36">
+      <p>© 2026 Dibby</p>
+    </a>
+    <nav aria-label="Legal y ayuda">
+      <a href="/reglas">Reglas del juego</a>
+      <a href="/privacidad">Privacidad</a>
+      <a href="/terminos">Términos</a>
+      <a href="/soporte">Soporte</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

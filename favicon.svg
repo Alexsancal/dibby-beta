@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512" width="512" height="512">
+  <title>Dibby</title>
+  <defs>
+    <!-- Cuerpo en forma de D -->
+    <path id="body" d="M166 110 H250 A150 150 0 0 1 250 410 H166 A48 48 0 0 1 118 362 V158 A48 48 0 0 1 166 110 Z"/>
+  </defs>
+  <g transform="translate(0 -35) rotate(-6 256 270)">
+    <!-- pies (detrás) -->
+    <g stroke="#0A1330" stroke-width="16" stroke-linejoin="round" fill="#0A1330">
+      <rect x="160" y="420" width="78" height="50" rx="25"/>
+      <rect x="276" y="420" width="78" height="50" rx="25"/>
+    </g>
+    <rect x="160" y="420" width="78" height="50" rx="25" fill="#C98A00"/>
+    <rect x="276" y="420" width="78" height="50" rx="25" fill="#C98A00"/>
+    <rect x="160" y="420" width="78" height="41" rx="20.5" fill="#FFC93C"/>
+    <rect x="276" y="420" width="78" height="41" rx="20.5" fill="#FFC93C"/>
+    <!-- contorno de cuerpo + labio -->
+    <g fill="#0A1330" stroke="#0A1330" stroke-width="22" stroke-linejoin="round">
+      <use xlink:href="#body"/>
+      <use xlink:href="#body" y="20"/>
+    </g>
+    <!-- labio (cara inferior más oscura) -->
+    <use xlink:href="#body" y="20" fill="#C98A00"/>
+    <!-- cuerpo -->
+    <use xlink:href="#body" fill="#FFC93C"/>
+    <!-- brillo superior (forma sólida) -->
+    <path d="M146 236 V174 A36 36 0 0 1 182 138 H214" fill="none" stroke="#FFE08A" stroke-width="18" stroke-linecap="round"/>
+    <!-- mejillas -->
+    <ellipse cx="202" cy="300" rx="19" ry="12" fill="#FF8A9A"/>
+    <ellipse cx="356" cy="300" rx="19" ry="12" fill="#FF8A9A"/>
+    <!-- ojos -->
+    <g stroke="#0A1330" stroke-width="10">
+      <ellipse cx="236" cy="232" rx="36" ry="45" fill="#FFFFFF"/>
+      <ellipse cx="318" cy="232" rx="36" ry="45" fill="#FFFFFF"/>
+    </g>
+    <ellipse cx="244" cy="238" rx="19" ry="26" fill="#0A1330"/>
+    <ellipse cx="326" cy="238" rx="19" ry="26" fill="#0A1330"/>
+    <circle cx="238" cy="227" r="7" fill="#FFFFFF"/>
+    <circle cx="320" cy="227" r="7" fill="#FFFFFF"/>
+    <!-- boca -->
+    <path d="M250 292 Q278 298 306 292 Q304 336 278 336 Q252 336 250 292 Z" fill="#0A1330" stroke="#0A1330" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M262 324 Q278 312 294 324 Q288 334 278 334 Q268 334 262 324 Z" fill="#FF4D5E"/>
+  </g>
+</svg>

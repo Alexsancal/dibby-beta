@@ -1,23 +1,171 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Reglas · Dibby (beta)</title><meta name="robots" content="noindex"><link rel="icon" href="favicon.ico">
-<style>body{margin:0;background:#0C1733;color:#EAF0FF;font:17px/1.6 -apple-system,system-ui,'Segoe UI',Roboto,sans-serif}
-main{max-width:720px;margin:0 auto;padding:32px 20px 64px}h1{font-size:30px;line-height:1.2;margin:8px 0 4px}
-h2{font-size:20px;margin:28px 0 6px;color:#FFD84D}a{color:#7FC8FF}.tag{display:inline-block;background:#FF5A5F;color:#fff;
-font-weight:800;font-size:13px;padding:2px 8px;border-radius:6px}.muted{color:#9FB0D6;font-size:15px}nav a{margin-right:14px}
-hr{border:0;border-top:1px solid #24345F;margin:32px 0}</style></head><body><main><nav><a href="./">Dibby beta</a><a href="privacidad">Privacidad</a><a href="terminos">Términos</a><a href="reglas">Reglas</a><a href="soporte">Soporte</a></nav>
-<p><span class="tag">VERSIÓN DE PRUEBA</span></p>
-<h1>Reglas del juego (versión de prueba)</h1>
-<h2>Puntos</h2>
-<p>Cada minijuego dura unos segundos y tiene una meta. Los puntos dependen solo de cómo juegas: no hay azar que decida
-el resultado. Las jugadas especiales suman extra y los errores restan poco.</p>
-<h2>Cofres</h2>
-<p>Los cofres solo se ganan jugando; nunca se compran. En esta versión su contenido es ficticio y no tiene valor.</p>
-<h2>Compras</h2>
-<p>Esta versión no tiene compras: los botones de la tienda muestran "Pronto".</p>
-<h2>Trampas</h2>
-<p>Las partidas con resultados imposibles pueden anularse.</p>
-<p class="muted">Dudas: <a href="mailto:alexscalderon4@gmail.com">alexscalderon4@gmail.com</a></p>
-<hr><p class="muted">Vigente desde el 7 de diciembre de 2026. Estas páginas cubren solo la versión de prueba de Dibby
-distribuida por TestFlight. Antes del lanzamiento público se publicarán el aviso de privacidad y los términos completos.</p>
-</main></body></html>
+<!--
+  Las probabilidades de cofres y ruleta salen de rules.json y firebase/functions/src/core/config.ts. Deben coincidir
+  exactamente con las que muestra la app y con la configuración del servidor (dominio progress); si cambian, actualizarlas aquí.
+-->
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reglas del juego de Dibby</title>
+<meta name="description" content="Cómo funciona una corrida de Dibby, juego limpio, cofres y sus probabilidades publicadas.">
+<link rel="canonical" href="https://playdibby.com/reglas">
+<meta name="theme-color" content="#0C1733">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dibby">
+<meta property="og:title" content="Reglas del juego de Dibby">
+<meta property="og:url" content="https://playdibby.com/reglas">
+<meta property="og:image" content="https://playdibby.com/assets/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Dibby, inicio">
+      <img class="mark" src="/assets/dibby_mark.svg" alt="" width="44" height="44">
+      <img class="word" src="/assets/dibby_wordmark.svg" alt="Dibby" width="92" height="42">
+    </a>
+    <nav aria-label="Principal">
+      <a href="/reglas" aria-current="page">Reglas</a>
+      <a href="/soporte">Soporte</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <div class="doc-head">
+    <h1 class="outlined">Reglas del juego</h1>
+    <p>Cómo funciona una corrida, qué cuenta como trampa y qué puede salir en cada cofre. Los valores pueden ajustarse con el tiempo; la app siempre muestra los vigentes.</p>
+  </div>
+
+  <article class="paper">
+    <p class="meta">Última actualización: 13 de diciembre de 2026</p>
+
+    <nav class="toc" aria-label="Contenido">
+      <strong>Contenido</strong>
+      <ol>
+        <li><a href="#corrida">La corrida</a></li>
+        <li><a href="#corazones">Corazones y revivir</a></li>
+        <li><a href="#vueltas">Vueltas y jefes</a></li>
+        <li><a href="#puntos">Puntos</a></li>
+        <li><a href="#modos">Otros modos</a></li>
+        <li><a href="#limpio">Juego limpio</a></li>
+        <li><a href="#cofres">Cofres y probabilidades</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="corrida">1. La corrida</h2>
+    <p>Una corrida es una serie de minijuegos que pasan uno tras otro, como un feed.</p>
+    <ul>
+      <li>Cada juego dura <strong>30 segundos como máximo</strong> y tiene una <strong>meta</strong>: la barra que ves encima del marcador.</li>
+      <li>Si llegas a la meta, el juego termina, celebras un segundo y el feed se desliza solo al siguiente. Los segundos que te sobren cuentan como bonus.</li>
+      <li>Si se acaba el tiempo sin llegar a la meta, pierdes un corazón y el feed sigue.</li>
+      <li>El orden es aleatorio, pero no se repite ninguno de los últimos 12 juegos y no salen más de dos seguidos con el mismo gesto.</li>
+    </ul>
+
+    <h2 id="corazones">2. Corazones y revivir</h2>
+    <ul>
+      <li>Empiezas cada corrida con <strong>3 corazones</strong> (4 si usas el booster Corazón extra).</li>
+      <li>Cuando te quedas sin corazones, puedes <strong>revivir</strong> o terminar la corrida. Revivir conserva tu vuelta, tu multiplicador y la dificultad.</li>
+      <li>El primer revivir de cada corrida se puede pagar viendo un anuncio (solo si tú quieres) o con 25 diamantes. Los siguientes cuestan 50, 100 y 200 diamantes. Hay un máximo de 4 revivires por corrida.</li>
+      <li>El precio se muestra siempre antes, en diamantes y en pesos, y el botón para terminar está separado del de pagar.</li>
+    </ul>
+
+    <h2 id="vueltas">3. Vueltas y jefes</h2>
+    <ul>
+      <li>Una <strong>vuelta</strong> son 6 juegos: 5 normales y un <strong>jefe</strong> al final.</li>
+      <li>Cada vuelta los juegos corren un poco más rápido y las metas suben. La primera vuelta es de calentamiento.</li>
+      <li>El jefe es un juego con un giro (por ejemplo Espejo, Niebla, Turbo o Mini), una meta más alta y 25 segundos. Si lo vences, recuperas un corazón (hasta un máximo de 3) y ganas un cofre.</li>
+      <li>En la corrida normal, la dificultad se ajusta un poco a ti: si fallas dos veces seguidas el mismo juego, su meta baja la próxima vez; si lo pasas con mucha holgura, sube. Esto <strong>no</strong> se aplica en el reto diario ni en la liga, donde todos juegan con las mismas metas.</li>
+    </ul>
+
+    <h2 id="puntos">4. Puntos</h2>
+    <p>Cada juego superado suma su puntuación (ajustada para que todos los juegos valgan parecido) más un bonus por los segundos que sobraron. Pasar metas con al menos 5 segundos de sobra sube tu multiplicador de ×1.0 hasta ×3.0; perder un corazón lo regresa a ×1.0. Las vueltas más avanzadas dan un poco más de puntos.</p>
+
+    <h2 id="modos">5. Otros modos</h2>
+    <ul>
+      <li><strong>Reto diario:</strong> los mismos 12 juegos, giros y metas para todos ese día (hora de la Ciudad de México). Tienes un intento que cuenta para la clasificación, sin revivir pagado.</li>
+      <li><strong>Liga semanal:</strong> compites en un grupo de 30 jugadores de tu nivel con tu mejor corrida de la semana. Los mejores suben de división y los últimos bajan. Los premios son fichas y diamantes.</li>
+      <li><strong>Modo libre:</strong> eliges un juego y practicas sin corazones ni clasificación.</li>
+    </ul>
+
+    <h2 id="limpio">6. Juego limpio</h2>
+    <p>Queremos que las clasificaciones sean justas para todos.</p>
+    <ul>
+      <li><strong>Verificamos cada puntuación en el servidor.</strong> Al terminar una corrida, el servidor vuelve a comprobar cada juego con su propio motor antes de aceptar los puntos, el récord o el puesto en la liga.</li>
+      <li>Está prohibido usar trampas, bots, scripts, apps modificadas, cambiar la hora del dispositivo, explotar errores o usar varias cuentas.</li>
+      <li>Si detectamos trampas, podemos <strong>reiniciar las puntuaciones</strong> de la cuenta, quitarla de la liga, retirar premios obtenidos con trampas y suspender o cerrar la cuenta.</li>
+      <li>Si encuentras un error o sospechas de alguien, avísanos en <a href="/soporte">Soporte</a>.</li>
+    </ul>
+
+    <h2 id="cofres">7. Cofres y probabilidades</h2>
+    <div class="box">
+      <p style="margin:0"><strong>Los cofres solo se ganan jugando.</strong> Nunca se venden, ni se abren o aceleran con diamantes ni con dinero. Lo mismo aplica a la ruleta diaria, que es gratis.</p>
+    </div>
+    <h3>Cómo se ganan</h3>
+    <ul>
+      <li>Al vencer a un jefe.</li>
+      <li>En la 1.ª, 3.ª y 6.ª corrida de cada día (cofre del día).</li>
+      <li>Cualquier otra corrida en la que superes al menos un juego te da un cofre de madera.</li>
+      <li>Al terminar cada semana de liga, según tu puesto (cofre de liga).</li>
+      <li>Con el cofre de anuncios, si eliges ver un anuncio (cada 4 horas, hasta 3 al día).</li>
+    </ul>
+    <p>Algunos cofres tardan un tiempo en abrirse. Cuando están listos, tu teléfono te puede avisar con una notificación.</p>
+
+    <h3>Probabilidades publicadas</h3>
+    <p>Cada cofre sale de una sola rareza, con estas probabilidades exactas. Garantía: si llevas 24 cofres seguidos sin épica o mejor, el siguiente es épico o mejor. Si ya tienes todas las skins de la rareza que toca, en su lugar recibes fichas (300 por una skin rara, 600 por una épica). Puedes guardar hasta 4 cofres sin abrir; se abren solos, uno tras otro.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Rareza</th><th>Cofre de jefe</th><th>Cofre del día</th><th>Cofre de madera</th><th>Cofre de anuncio</th><th>Cofre de liga</th></tr></thead>
+        <tbody>
+          <tr><td>Común</td><td><strong>70 %</strong><br><small>60–120 fichas</small></td><td><strong>60 %</strong><br><small>80–160 fichas</small></td><td><strong>80 %</strong><br><small>30–70 fichas</small></td><td><strong>75 %</strong><br><small>40–90 fichas</small></td><td>—</td></tr>
+          <tr><td>Rara</td><td><strong>24 %</strong><br><small>150–250 fichas + 1 objeto</small></td><td><strong>30 %</strong><br><small>200–300 fichas + 1 objeto</small></td><td><strong>18 %</strong><br><small>80–140 fichas + 1 objeto</small></td><td><strong>22 %</strong><br><small>100–180 fichas + 1 objeto</small></td><td><strong>70 %</strong><br><small>300–500 fichas + 1 objeto</small></td></tr>
+          <tr><td>Épica</td><td><strong>5 %</strong><br><small>10–20 diamantes + skin rara</small></td><td><strong>8 %</strong><br><small>25–50 diamantes + skin rara</small></td><td><strong>2 %</strong><br><small>10–20 diamantes</small></td><td><strong>3 %</strong><br><small>10–25 diamantes</small></td><td><strong>25 %</strong><br><small>50–80 diamantes + skin rara</small></td></tr>
+          <tr><td>Legendaria</td><td><strong>1 %</strong><br><small>30–50 diamantes + skin épica</small></td><td><strong>2 %</strong><br><small>80–120 diamantes + skin épica</small></td><td>—</td><td>—</td><td><strong>5 %</strong><br><small>120–200 diamantes + skin épica</small></td></tr>
+          <tr><td>Tiempo de apertura</td><td>3 h</td><td>1 h</td><td>15 min</td><td>al instante</td><td>8 h</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Ruleta diaria</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Premio</th><th>Probabilidad</th></tr></thead>
+        <tbody>
+          <tr><td>50 fichas</td><td>18 %</td></tr>
+          <tr><td>75 fichas</td><td>18 %</td></tr>
+          <tr><td>100 fichas</td><td>28 %</td></tr>
+          <tr><td>150 fichas</td><td>14 %</td></tr>
+          <tr><td>200 fichas</td><td>11 %</td></tr>
+          <tr><td>300 fichas</td><td>8 %</td></tr>
+          <tr><td>500 fichas</td><td>3 %</td></tr>
+          </tbody>
+      </table>
+    </div>
+    <p>La ruleta se gira una vez al día y el resultado lo decide el servidor. Cada día seguido que la giras suma +10 % al premio, hasta 7 días. Las probabilidades de cada columna suman 100 %. Si alguna cambia, la actualizamos aquí y en la app al mismo tiempo.</p>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Dibby, inicio">
+      <img class="mark" src="/assets/dibby_mark.svg" alt="" width="36" height="36">
+      <p>© 2026 Dibby</p>
+    </a>
+    <nav aria-label="Legal y ayuda">
+      <a href="/reglas" aria-current="page">Reglas del juego</a>
+      <a href="/privacidad">Privacidad</a>
+      <a href="/terminos">Términos</a>
+      <a href="/soporte">Soporte</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

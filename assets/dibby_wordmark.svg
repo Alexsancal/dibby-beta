@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="9 16 693 320" width="693" height="320">
+  <title>Dibby</title>
+  <defs>
+    <!-- Letras dibujadas a mano como trazos redondos (sin fuente) -->
+    <g id="word" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="rotate(-5 115 140)">
+        <path d="M62 72 V208 M62 72 H100 A68 68 0 0 1 100 208 H62"/>
+      </g>
+      <g transform="rotate(4 232 145)">
+        <path d="M232 132 V208 M232 64 L232 64.1"/>
+      </g>
+      <g transform="rotate(-3 334 140)">
+        <path d="M290 72 V208 M290 170 A44 38 0 1 0 378 170 A44 38 0 1 0 290 170"/>
+      </g>
+      <g transform="rotate(4 470 140)">
+        <path d="M426 72 V208 M426 170 A44 38 0 1 0 514 170 A44 38 0 1 0 426 170"/>
+      </g>
+      <g transform="rotate(-4 612 190)">
+        <path d="M572 132 V166 A40 40 0 0 0 652 166 M652 132 V230 A40 40 0 0 1 612 270 H596"/>
+      </g>
+    </g>
+  </defs>
+  <g transform="translate(0 6)">
+    <!-- sombra dura + contorno -->
+    <g stroke="#0A1330" stroke-width="70">
+      <use xlink:href="#word" y="12"/>
+      <use xlink:href="#word" y="6"/>
+      <use xlink:href="#word"/>
+      <use xlink:href="#word" y="-7"/>
+    </g>
+    <!-- labio inferior -->
+    <use xlink:href="#word" stroke="#C98A00" stroke-width="44"/>
+    <!-- cara -->
+    <use xlink:href="#word" y="-7" stroke="#FFC93C" stroke-width="44"/>
+    <!-- brillo en la D (igual que en la mascota) -->
+    <path transform="translate(0 -7) rotate(-5 115 140)" d="M52 128 V90 A10 10 0 0 1 62 80 H80" fill="none" stroke="#FFE08A" stroke-width="9" stroke-linecap="round"/>
+  </g>
+</svg>

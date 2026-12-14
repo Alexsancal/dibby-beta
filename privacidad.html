@@ -1,40 +1,198 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacidad · Dibby (beta)</title><meta name="robots" content="noindex"><link rel="icon" href="favicon.ico">
-<style>body{margin:0;background:#0C1733;color:#EAF0FF;font:17px/1.6 -apple-system,system-ui,'Segoe UI',Roboto,sans-serif}
-main{max-width:720px;margin:0 auto;padding:32px 20px 64px}h1{font-size:30px;line-height:1.2;margin:8px 0 4px}
-h2{font-size:20px;margin:28px 0 6px;color:#FFD84D}a{color:#7FC8FF}.tag{display:inline-block;background:#FF5A5F;color:#fff;
-font-weight:800;font-size:13px;padding:2px 8px;border-radius:6px}.muted{color:#9FB0D6;font-size:15px}nav a{margin-right:14px}
-hr{border:0;border-top:1px solid #24345F;margin:32px 0}</style></head><body><main><nav><a href="./">Dibby beta</a><a href="privacidad">Privacidad</a><a href="terminos">Términos</a><a href="reglas">Reglas</a><a href="soporte">Soporte</a></nav>
-<p><span class="tag">VERSIÓN DE PRUEBA</span></p>
-<h1>Privacidad de la versión de prueba</h1>
-<p>Esta versión de prueba de Dibby <strong>no recopila, no envía y no vende datos personales</strong>.</p>
-<h2>Qué se guarda y dónde</h2>
-<p>Tu apodo, tu progreso, tus puntos, la fecha de nacimiento que escribes al empezar y tus ajustes se guardan
-<strong>solo en tu teléfono</strong>. No hay servidor ni cuenta: nada sale del dispositivo. Si borras la app, se borra todo.</p>
-<h2>Anuncios y compras</h2>
-<p>Esta versión no muestra anuncios ni cobra nada. Las compras aparecen como "Pronto" y no se pueden hacer.</p>
-<h2>TestFlight</h2>
-<p>Apple, a través de TestFlight, puede compartir con nosotros datos de la prueba: el correo o nombre con el que te
-invitamos, datos de fallos (crashes), el modelo del dispositivo y los comentarios y capturas que tú decidas enviar.
-Los usamos solo para corregir errores y mejorar el juego, y los borramos al terminar la prueba. Apple trata esos datos
-según su propia política de privacidad.</p>
-<h2>Comentarios por correo</h2>
-<p>Si usas "Enviar comentarios" en la app, se abre tu app de correo con el mensaje ya escrito y <strong>tú decides si lo
-envías</strong>. Si lo envías, recibimos tu dirección de correo, tu texto, la versión de la app y el tipo de teléfono.
-Los usamos solo para responderte y mejorar el juego, y los borramos al terminar la prueba. La app no envía nada por su
-cuenta.</p>
-<h2>Menores</h2>
-<p>Dibby no está dirigido a menores de 13 años. La app pide la fecha de nacimiento al empezar y bloquea el acceso a
-menores de 13 en el teléfono.</p>
-<h2>Contacto</h2>
-<p>Dudas o solicitudes sobre tus datos: <a href="mailto:alexscalderon4@gmail.com">alexscalderon4@gmail.com</a>.</p>
-<hr><h2 lang="en">Summary in English</h2>
-<p lang="en">This beta of Dibby does not collect, send or sell personal data. Your nickname, progress, birth date and
-settings stay on your phone only; there is no server or account. No ads, no purchases. Apple's TestFlight may share
-crash reports, device model and the feedback you choose to send. If you use "Send feedback", your email app opens
-with the message prefilled and you decide whether to send it (we then get your email address, text, app version and
-phone model). We use all of it only to fix bugs and delete it after the beta. Not directed to children under 13. Contact: alexscalderon4@gmail.com.</p>
-<hr><p class="muted">Vigente desde el 7 de diciembre de 2026. Estas páginas cubren solo la versión de prueba de Dibby
-distribuida por TestFlight. Antes del lanzamiento público se publicarán el aviso de privacidad y los términos completos.</p>
-</main></body></html>
+<!--
+  Pendiente: revisar con un abogado mexicano (plazos de conservación, autoridad de protección de datos vigente y bases
+  legales del RGPD). Si cambian los anuncios de la app (intersticiales, ATT), actualizar esta página.
+-->
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aviso de privacidad de Dibby</title>
+<meta name="description" content="Qué datos trata Dibby, para qué, con quién se comparten y cómo ejercer tus derechos ARCO o borrar tu cuenta.">
+<link rel="canonical" href="https://playdibby.com/privacidad">
+<meta name="theme-color" content="#0C1733">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dibby">
+<meta property="og:title" content="Aviso de privacidad de Dibby">
+<meta property="og:url" content="https://playdibby.com/privacidad">
+<meta property="og:image" content="https://playdibby.com/assets/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Dibby, inicio">
+      <img class="mark" src="/assets/dibby_mark.svg" alt="" width="44" height="44">
+      <img class="word" src="/assets/dibby_wordmark.svg" alt="Dibby" width="92" height="42">
+    </a>
+    <nav aria-label="Principal">
+      <a href="/reglas">Reglas</a>
+      <a href="/soporte">Soporte</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <div class="doc-head">
+    <h1 class="outlined">Aviso de privacidad</h1>
+    <p>Aquí explicamos qué datos usa Dibby, para qué y qué puedes hacer con ellos. Lo escribimos en lenguaje claro; si algo no se entiende, escríbenos.</p>
+  </div>
+
+  <article class="paper">
+    <p class="meta">Fecha de entrada en vigor: 13 de diciembre de 2026</p>
+
+    <nav class="toc" aria-label="Contenido">
+      <strong>Contenido</strong>
+      <ol>
+        <li><a href="#responsable">Quién es el responsable</a></li>
+        <li><a href="#datos">Datos que tratamos</a></li>
+        <li><a href="#no">Datos que no pedimos</a></li>
+        <li><a href="#finalidades">Para qué los usamos</a></li>
+        <li><a href="#terceros">Con quién los compartimos</a></li>
+        <li><a href="#anuncios">Anuncios</a></li>
+        <li><a href="#menores">Edad mínima y modo adolescente</a></li>
+        <li><a href="#derechos">Tus derechos (ARCO)</a></li>
+        <li><a href="#borrar">Borrar tu cuenta</a></li>
+        <li><a href="#conservacion">Cuánto tiempo los guardamos</a></li>
+        <li><a href="#seguridad">Seguridad</a></li>
+        <li><a href="#rgpd">Usuarios fuera de México</a></li>
+        <li><a href="#cambios">Cambios a este aviso</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="responsable">1. Quién es el responsable</h2>
+    <p>Alejandro Sánchez Calderón (en adelante, "Dibby", "nosotros"), con domicilio en la Ciudad de México, México, es responsable del tratamiento de tus datos personales cuando usas la app Dibby y este sitio, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares y su normativa aplicable.</p>
+    <p>Para cualquier tema de privacidad: <a href="mailto:support@playdibby.com">support@playdibby.com</a>.</p>
+
+    <h2 id="datos">2. Datos que tratamos</h2>
+    <h3>Datos de tu cuenta</h3>
+    <ul>
+      <li><strong>Correo electrónico.</strong> Entras con tu correo y un código de un solo uso que te enviamos; no usamos contraseñas. Guardamos el correo para identificar tu cuenta y enviarte esos códigos.</li>
+      <li><strong>Edad o fecha de nacimiento.</strong> La pedimos al registrarte para saber si puedes usar la app y si aplica el modo adolescente.</li>
+      <li><strong>Nombre de jugador y avatar</strong> que tú elijas. Otros jugadores pueden verlos en las ligas y en las clasificaciones. No uses tu nombre real si no quieres.</li>
+    </ul>
+    <h3>Datos de juego</h3>
+    <ul>
+      <li>Puntuaciones, corridas, reto diario, progreso, nivel, racha, misiones, liga, colección y cosméticos.</li>
+      <li>Saldos de monedas virtuales (fichas y diamantes) y su historial de movimientos.</li>
+      <li>Datos técnicos de cada partida (semilla, tiempos y entradas del juego) para verificar en el servidor que la puntuación es legítima.</li>
+      <li>Historial de compras: producto, fecha, importe, tienda e identificador de la transacción. <strong>Nunca vemos los datos de tu tarjeta.</strong></li>
+      <li>Eventos de uso dentro de la app (por ejemplo, qué juegos abres, cuánto duran las sesiones, en qué pantalla se cierra la app o si hubo un error). Se guardan en nuestra propia base de datos, no en herramientas de analítica de terceros.</li>
+      <li><strong>Comentarios que nos mandas</strong> desde "Enviar comentarios" (el texto y el tema que elijas), ligados a tu cuenta. Solo los lee nuestro equipo para mejorar la app y se borran si borras tu cuenta. No pongas datos personales en ellos.</li>
+    </ul>
+    <h3>Datos técnicos del dispositivo</h3>
+    <ul>
+      <li>Modelo y sistema operativo del dispositivo, versión de la app, idioma y zona horaria.</li>
+      <li>Dirección IP, que nuestros proveedores de infraestructura procesan al conectarte para entregar el servicio, prevenir abusos y mantener la seguridad.</li>
+    </ul>
+
+    <h2 id="no">3. Datos que no pedimos</h2>
+    <p>Dibby no accede a tu ubicación precisa, contactos, fotos, cámara ni micrófono. El identificador publicitario de tu iPhone solo se usa si nos das permiso de rastreo (App Tracking Transparency); ver la sección <a href="#anuncios">Anuncios</a>. Nunca lo pedimos a menores de 18 años.</p>
+    <p>No tratamos datos personales sensibles.</p>
+
+    <h2 id="finalidades">4. Para qué los usamos</h2>
+    <p>Usamos tus datos para estas finalidades, que son <strong>necesarias</strong> para darte el servicio:</p>
+    <ol>
+      <li>Crear y mantener tu cuenta e iniciar sesión con código por correo.</li>
+      <li>Hacer funcionar el juego: guardar tu progreso, calcular puntuaciones, ligas, misiones, rachas, cofres y premios.</li>
+      <li>Verificar compras y entregarte lo que compraste, y restaurar compras.</li>
+      <li>Aplicar la edad mínima y el modo adolescente, incluido el tope de gasto mensual.</li>
+      <li>Prevenir trampas, fraudes y abusos, y proteger la seguridad de la app.</li>
+      <li>Atender tus solicitudes de soporte y de derechos ARCO.</li>
+      <li>Entender cómo se usa la app para corregir errores y equilibrar la dificultad de los juegos.</li>
+      <li>Cumplir obligaciones legales, fiscales y requerimientos de autoridades.</li>
+    </ol>
+    <p>No usamos tus datos para mercadotecnia, no te enviamos publicidad por correo y <strong>no vendemos tus datos</strong>. Si algún día quisiéramos usarlos para una finalidad distinta, te lo diremos antes y te daremos la opción de negarte.</p>
+    <p><strong>Notificaciones.</strong> Las notificaciones de Dibby (por ejemplo, "tu cofre ya está listo") son locales: las programa tu propio dispositivo y no pasan por nuestros servidores. Puedes desactivarlas en los ajustes del teléfono.</p>
+
+    <h2 id="terceros">5. Con quién los compartimos</h2>
+    <p>Compartimos datos solo con proveedores que nos ayudan a operar la app y que los tratan por cuenta nuestra o bajo sus propias políticas, según se indica:</p>
+    <div class="table-wrap stack">
+      <table>
+        <thead><tr><th>Proveedor</th><th>Para qué</th><th>Qué datos</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Proveedor"><strong>Google Firebase</strong> (Authentication, Cloud Functions, Firestore)</td><td data-label="Para qué">Infraestructura: inicio de sesión, servidores y base de datos. Los servidores están en Estados Unidos.</td><td data-label="Qué datos">Correo, datos de juego, eventos de uso, datos técnicos e IP.</td></tr>
+          <tr><td data-label="Proveedor"><strong>Apple App Store</strong> y <strong>Google Play</strong></td><td data-label="Para qué">Procesan los pagos de las compras y suscripciones.</td><td data-label="Qué datos">Ellos tratan tus datos de pago bajo sus propias políticas; nosotros solo recibimos la confirmación de la compra.</td></tr>
+          <tr><td data-label="Proveedor"><strong>RevenueCat</strong></td><td data-label="Para qué">Validar compras y suscripciones.</td><td data-label="Qué datos">Un identificador anónimo de usuario de la app y los recibos de compra. No recibe tu correo.</td></tr>
+          <tr><td data-label="Proveedor"><strong>Google AdMob</strong></td><td data-label="Para qué">Mostrar anuncios con recompensa cuando tú eliges ver uno.</td><td data-label="Qué datos">Ver la sección <a href="#anuncios">Anuncios</a>.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Algunos de estos proveedores están fuera de México, principalmente en Estados Unidos, por lo que tus datos pueden transferirse y almacenarse allí con medidas de protección contractuales. También podemos revelar datos si una ley o una autoridad competente lo exige, o para defender nuestros derechos o los de otros usuarios.</p>
+
+    <h2 id="anuncios">6. Anuncios</h2>
+    <p>Dibby muestra anuncios de Google AdMob de dos tipos:</p>
+    <ul>
+      <li><strong>Con recompensa</strong>: solo cuando tú decides ver uno (por ejemplo, para revivir, duplicar fichas o XP, o tener 5 segundos más).</li>
+      <li><strong>Entre corridas</strong> (intersticiales): a veces, al salir del resumen de una corrida. Nunca durante una partida ni al abrir la app, nunca en las primeras corridas y nunca en el modo adolescente. <strong>Cualquier compra con dinero real los quita para siempre</strong> de tu cuenta, también si cambias de teléfono y restauras tus compras.</li>
+    </ul>
+    <p>Por defecto pedimos a AdMob <strong>anuncios no personalizados</strong>: no se basan en tu historial ni en perfiles de intereses. En iPhone, después de algunas corridas, podemos preguntarte si quieres anuncios de cosas que te interesen; si aceptas en la ventana de Apple (App Tracking Transparency), AdMob puede usar el identificador publicitario de tu dispositivo para mostrarte anuncios personalizados. Si no aceptas, o si tienes menos de 18 años, los anuncios siguen siendo no personalizados. Puedes cambiarlo cuando quieras en Ajustes → Privacidad y seguridad → Rastreo.</p>
+    <p>Aun así, para entregar el anuncio, medirlo y prevenir fraude, AdMob puede procesar información del dispositivo (modelo, sistema, idioma), tu dirección IP e interacciones con el anuncio. Google trata esos datos según su propia política de privacidad: <a href="https://policies.google.com/technologies/ads?hl=es" rel="noopener">policies.google.com/technologies/ads</a>.</p>
+    <p>En el modo adolescente los anuncios se limitan a contenido apto para adolescentes.</p>
+
+    <h2 id="menores">7. Edad mínima y modo adolescente</h2>
+    <ul>
+      <li>Dibby es para personas de <strong>13 años o más</strong>. Si tienes menos de 13, no puedes crear una cuenta.</li>
+      <li>Si tienes entre 13 y 17 años, la app activa el <strong>modo adolescente</strong>: tope de gasto de MXN 500 al mes, sin ofertas emergentes y con anuncios aptos para tu edad. Te recomendamos usar Dibby con el conocimiento de tu madre, padre o tutor.</li>
+      <li>No recopilamos a sabiendas datos de menores de 13 años. Si eres madre, padre o tutor y crees que un menor de 13 nos dio sus datos, escríbenos a <a href="mailto:support@playdibby.com">support@playdibby.com</a> y borraremos la cuenta.</li>
+    </ul>
+
+    <h2 id="derechos">8. Tus derechos (ARCO)</h2>
+    <p>Tienes derecho a <strong>acceder</strong> a tus datos, <strong>rectificarlos</strong> si son inexactos, <strong>cancelarlos</strong> (pedir que los borremos) y <strong>oponerte</strong> a su uso para fines concretos. También puedes revocar tu consentimiento o limitar el uso de tus datos, aunque algunas cosas no se podrán hacer sin dejar de darte el servicio.</p>
+    <p>Para ejercerlos, escribe a <a href="mailto:support@playdibby.com">support@playdibby.com</a> desde el correo de tu cuenta e incluye:</p>
+    <ul>
+      <li>tu nombre de jugador y el correo de tu cuenta;</li>
+      <li>qué derecho quieres ejercer y sobre qué datos;</li>
+      <li>si actúas en nombre de otra persona, el documento que lo acredite.</li>
+    </ul>
+    <p>Te responderemos en un máximo de 20 días hábiles, y si procede, lo aplicaremos dentro de los 15 días hábiles siguientes. Si no estás conforme con la respuesta, puedes acudir a la autoridad mexicana de protección de datos personales.</p>
+
+    <h2 id="borrar">9. Borrar tu cuenta</h2>
+    <p>Puedes borrar tu cuenta cuando quieras desde la app: <strong>Perfil → Eliminar cuenta</strong>. Se eliminan tu cuenta y los datos asociados (progreso, saldos, inventario e historial de juego). Esta acción no se puede deshacer y lo que tenías en la app se pierde.</p>
+    <p>Si ya no tienes la app, escríbenos desde el correo de tu cuenta. Más detalles en <a href="/soporte#borrar">Soporte</a>.</p>
+    <p>Borrar la cuenta <strong>no cancela una suscripción</strong> activa: cancélala en los ajustes de tu Apple ID o de Google Play.</p>
+
+    <h2 id="conservacion">10. Cuánto tiempo los guardamos</h2>
+    <ul>
+      <li>Datos de cuenta y de juego: mientras tu cuenta esté activa. Al borrarla, se eliminan en un plazo máximo de 30 días, y las copias de respaldo se sobrescriben en los 30 días siguientes.</li>
+      <li>Datos técnicos de partidas para antitrampas: hasta 90 días.</li>
+      <li>Historial de compras: el tiempo que exijan las leyes fiscales y mercantiles, sin usarlo para otra cosa.</li>
+      <li>Datos que tengamos que guardar por una obligación legal o para resolver una disputa: solo el tiempo necesario para ello.</li>
+    </ul>
+    <p>Podemos conservar estadísticas agregadas que ya no te identifican.</p>
+
+    <h2 id="seguridad">11. Seguridad</h2>
+    <p>Usamos medidas técnicas y administrativas razonables para proteger tus datos: conexiones cifradas, reglas de acceso a la base de datos, verificación de compras en el servidor y acceso limitado del personal. Ningún sistema es infalible; si ocurriera una vulneración que afecte de forma importante tus derechos, te lo informaremos.</p>
+
+    <h2 id="rgpd">12. Usuarios fuera de México</h2>
+    <p>Dibby se lanza primero en México y Latinoamérica. Si usas la app desde un país con leyes de protección de datos como el Reglamento General de Protección de Datos de la Unión Europea, tratamos tus datos con estas bases: la ejecución del contrato (darte el juego que pediste), nuestro interés legítimo (seguridad, antitrampas y mejora del juego) y el cumplimiento de obligaciones legales. Además de los derechos de la sección 8, puedes pedir la portabilidad de tus datos y presentar una reclamación ante la autoridad de protección de datos de tu país.</p>
+    <p>En Estados Unidos no vendemos ni compartimos datos personales para publicidad dirigida entre contextos.</p>
+
+    <h2 id="cambios">13. Cambios a este aviso</h2>
+    <p>Si cambiamos este aviso, publicaremos la nueva versión en esta página con su fecha. Si el cambio es importante, también te avisaremos dentro de la app antes de que entre en vigor.</p>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Dibby, inicio">
+      <img class="mark" src="/assets/dibby_mark.svg" alt="" width="36" height="36">
+      <p>© 2026 Dibby</p>
+    </a>
+    <nav aria-label="Legal y ayuda">
+      <a href="/reglas">Reglas del juego</a>
+      <a href="/privacidad" aria-current="page">Privacidad</a>
+      <a href="/terminos">Términos</a>
+      <a href="/soporte">Soporte</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
