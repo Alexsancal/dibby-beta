@@ -1,10 +1,4 @@
 # app-ads.txt de Dibby (https://playdibby.com/app-ads.txt)
-#
-# TODO: cuando exista la cuenta de Google AdMob, sustituye estas líneas por la línea
-# que AdMob muestra en Apps → Ver todas las apps → app-ads.txt, con este formato:
-#
-#   google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
-#
-# Requisitos: este archivo debe estar en la raíz del dominio que pongas como
-# "Marketing URL" / sitio del desarrollador en App Store Connect y Google Play,
-# servido como texto plano. AdMob tarda hasta 24 h en verificarlo.
+# Cuenta de Google AdMob de Dibby (pub-1174822274159933). Debe estar en la raíz del dominio que va como
+# "Marketing URL" en App Store Connect y Google Play, servido como texto plano.
+google.com, pub-1174822274159933, DIRECT, f08c47fec0942fa0
