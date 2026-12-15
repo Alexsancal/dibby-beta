@@ -46,7 +46,7 @@
   </div>
 
   <article class="paper">
-    <p class="meta">Fecha de entrada en vigor: 13 de diciembre de 2026</p>
+    <p class="meta">Fecha de entrada en vigor: 15 de diciembre de 2026</p>
 
     <nav class="toc" aria-label="Contenido">
       <strong>Contenido</strong>
@@ -121,7 +121,8 @@
           <tr><td data-label="Proveedor"><strong>Google Firebase</strong> (Authentication, Cloud Functions, Firestore)</td><td data-label="Para qué">Infraestructura: inicio de sesión, servidores y base de datos. Los servidores están en Estados Unidos.</td><td data-label="Qué datos">Correo, datos de juego, eventos de uso, datos técnicos e IP.</td></tr>
           <tr><td data-label="Proveedor"><strong>Apple App Store</strong> y <strong>Google Play</strong></td><td data-label="Para qué">Procesan los pagos de las compras y suscripciones.</td><td data-label="Qué datos">Ellos tratan tus datos de pago bajo sus propias políticas; nosotros solo recibimos la confirmación de la compra.</td></tr>
           <tr><td data-label="Proveedor"><strong>RevenueCat</strong></td><td data-label="Para qué">Validar compras y suscripciones.</td><td data-label="Qué datos">Un identificador anónimo de usuario de la app y los recibos de compra. No recibe tu correo.</td></tr>
-          <tr><td data-label="Proveedor"><strong>Google AdMob</strong></td><td data-label="Para qué">Mostrar anuncios con recompensa cuando tú eliges ver uno.</td><td data-label="Qué datos">Ver la sección <a href="#anuncios">Anuncios</a>.</td></tr>
+          <tr><td data-label="Proveedor"><strong>Google AdMob</strong></td><td data-label="Para qué">Mostrar anuncios: con recompensa cuando tú eliges ver uno y, a veces, entre corridas.</td><td data-label="Qué datos">Ver la sección <a href="#anuncios">Anuncios</a>.</td></tr>
+          <tr><td data-label="Proveedor"><strong>Meta Platforms</strong> (SDK de Meta y API de conversiones, solo iPhone)</td><td data-label="Para qué">Medir nuestras campañas de publicidad en Facebook e Instagram: cuántas personas instalan, abren y empiezan a jugar Dibby, y cuántas compran.</td><td data-label="Qué datos">Ver la sección <a href="#anuncios">Anuncios</a>.</td></tr>
         </tbody>
       </table>
     </div>
@@ -133,8 +134,9 @@
       <li><strong>Con recompensa</strong>: solo cuando tú decides ver uno (por ejemplo, para revivir, duplicar fichas o XP, o tener 5 segundos más).</li>
       <li><strong>Entre corridas</strong> (intersticiales): a veces, al salir del resumen de una corrida. Nunca durante una partida ni al abrir la app, nunca en las primeras corridas y nunca en el modo adolescente. <strong>Cualquier compra con dinero real los quita para siempre</strong> de tu cuenta, también si cambias de teléfono y restauras tus compras.</li>
     </ul>
-    <p>Por defecto pedimos a AdMob <strong>anuncios no personalizados</strong>: no se basan en tu historial ni en perfiles de intereses. En iPhone, después de algunas corridas, podemos preguntarte si quieres anuncios de cosas que te interesen; si aceptas en la ventana de Apple (App Tracking Transparency), AdMob puede usar el identificador publicitario de tu dispositivo para mostrarte anuncios personalizados. Si no aceptas, o si tienes menos de 18 años, los anuncios siguen siendo no personalizados. Puedes cambiarlo cuando quieras en Ajustes → Privacidad y seguridad → Rastreo.</p>
+    <p>Por defecto pedimos a AdMob <strong>anuncios no personalizados</strong>: no se basan en tu historial ni en perfiles de intereses. En iPhone, al terminar tu primera corrida, podemos preguntarte si quieres anuncios de cosas que te interesen; si aceptas en la ventana de Apple (App Tracking Transparency), AdMob puede usar el identificador publicitario de tu dispositivo para mostrarte anuncios personalizados. Si no aceptas, o si tienes menos de 18 años, los anuncios siguen siendo no personalizados. Puedes cambiarlo cuando quieras en Ajustes → Privacidad y seguridad → Rastreo.</p>
     <p>Aun así, para entregar el anuncio, medirlo y prevenir fraude, AdMob puede procesar información del dispositivo (modelo, sistema, idioma), tu dirección IP e interacciones con el anuncio. Google trata esos datos según su propia política de privacidad: <a href="https://policies.google.com/technologies/ads?hl=es" rel="noopener">policies.google.com/technologies/ads</a>.</p>
+    <p><strong>Medición de campañas con Meta (solo iPhone).</strong> Cuando anunciamos Dibby en Facebook o Instagram, usamos el SDK de Meta para saber si nuestros anuncios funcionan: Meta recibe que la app se instaló o se abrió y que terminaste tu primera corrida, junto con datos técnicos del dispositivo y la dirección IP. Cuando compras algo, RevenueCat le avisa a Meta del producto y el precio con un identificador anónimo. Nunca le mandamos tu correo, tu apodo ni tus puntajes. El identificador publicitario de tu dispositivo solo se usa si aceptas en la ventana de Apple. En el modo adolescente no se usa el identificador publicitario ni se manda ningún evento propio: la app solo avisa de la apertura, sin identificadores. Meta trata esos datos según su política: <a href="https://www.facebook.com/privacy/policy" rel="noopener">facebook.com/privacy/policy</a>.</p>
     <p>En el modo adolescente los anuncios se limitan a contenido apto para adolescentes.</p>
 
     <h2 id="menores">7. Edad mínima y modo adolescente</h2>
