@@ -1,4 +1,1 @@
-# app-ads.txt de Dibby (https://playdibby.com/app-ads.txt)
-# Cuenta de Google AdMob de Dibby (pub-1174822274159933). Debe estar en la raíz del dominio que va como
-# "Marketing URL" en App Store Connect y Google Play, servido como texto plano.
 google.com, pub-1174822274159933, DIRECT, f08c47fec0942fa0
